@@ -1,0 +1,33 @@
+/* Centrage du contenu et espacement */
+.container {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+/* Boîte de couleur */
+#color-box {
+    width: 200px;               /* largeur fixe */
+    height: 200px;              /* hauteur fixe */
+    background-color: lightblue; /* couleur de fond par défaut */
+    margin: 20px auto;          /* centre la boîte horizontalement */
+    border-radius: 10px;        /* coins arrondis (optionnel) */
+    box-shadow: 0 0 10px rgba(0,0,0,0.2); /* ombre légère */
+}
+
+/* Bouton attrayant */
+#change-color-btn {
+    background-color: #007BFF;   /* bleu principal */
+    color: white;                /* texte blanc */
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Effet au survol */
+#change-color-btn:hover {
+    background-color: #0056b3;   /* bleu plus foncé au survol */
+}
